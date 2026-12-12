@@ -1,0 +1,67 @@
+.root,
+.field {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+.root {
+  isolation: isolate;
+}
+.field {
+  touch-action: pan-y pinch-zoom;
+  user-select: none;
+  cursor: grab;
+  mask-image: linear-gradient(
+    to bottom,
+    transparent,
+    #000 13%,
+    #000 87%,
+    transparent
+  );
+}
+.field:active {
+  cursor: grabbing;
+}
+.scene {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 0;
+  height: 0;
+  transform-style: preserve-3d;
+}
+.tile {
+  position: absolute;
+  backface-visibility: hidden;
+  background: #202126 center top / cover no-repeat;
+  border: 1px solid #ffffff30;
+  border-radius: 5px;
+  box-shadow: 0 6px 15px #0002;
+  will-change: transform, opacity;
+}
+.pause {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid #ffffff4d;
+  color: #fff;
+  background-color: #0b0b0ed9;
+  right: max(4vw, 12px);
+  bottom: clamp(12px, 4vh, 32px);
+  cursor: pointer;
+}
+.pause:hover {
+  background-color: #22273a;
+}
+.pause:focus-visible {
+  outline: 2px solid #93a5ff;
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .pause {
+    display: none;
+  }
+}

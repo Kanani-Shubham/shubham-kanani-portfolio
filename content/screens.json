@@ -1,0 +1,88 @@
+{
+  "talentos": [
+    "TalentOS dashboard with career matches, a skill profile and a coaching tip",
+    "GitHub language breakdown and a list of public repositories",
+    "Opportunity Hub showing internship matches and role filters",
+    "Learning paths for SQL, computer science and frontend development",
+    "AI engineering roadmap with a selected topic and progress controls",
+    "TalentOS landing page introducing the portfolio analysis tools"
+  ],
+  "ecosphere": [
+    "EcoSphere daily footprint, eco points and walking challenge",
+    "Scan hub for receipts, products and utility bills",
+    "Monthly carbon score with a city emissions comparison chart",
+    "Eco tools for energy, travel and daily challenges",
+    "Achievement badges with progress toward the next level"
+  ],
+  "gov-exam": [
+    "ExamAI Pro dashboard with a target exam, countdown and daily practice",
+    "Practice set options for subject, language, difficulty and question count",
+    "Smart PDF Tests indexing a document to build a study guide",
+    "Timed SBI-PO practice question with five answer choices",
+    "Assessment report showing correct answers and explanations",
+    "Study analytics showing accuracy by subject"
+  ],
+  "trademind": [
+    "TradeMind simulated portfolio with Indian market indices and popular stocks",
+    "Watchlist of NSE stocks with an asset search",
+    "Ether price chart with candlesticks and spot or leverage controls",
+    "Two active simulated positions with their running gains and losses",
+    "Virtual trading history with orders for ETH and BNB",
+    "Virtual wallet balance and a simulated Solana holding"
+  ],
+  "mockmate": [
+    "MockMate interview setup for role, seniority, skills and an optional résumé",
+    "Practice interview with a question about TalentOS and voice input controls",
+    "An interview response about designing a full-stack application",
+    "Sample evaluation with an overall score, strengths and improvement suggestions"
+  ],
+  "tender": [
+    "Tender generator showing example project details and bid dates",
+    "Sample eligibility criteria, scope of work and technical requirements",
+    "Sample project deliverables, milestones and contractual terms",
+    "Optional signature upload and generated PDF download controls"
+  ],
+  "daily247": [
+    "Weekly schedule assistant with a text request and a generated routine",
+    "Schedule manager with a date selector and color-coded tasks",
+    "Daily overview highlighting the current task and what comes next",
+    "Dark mode goals view with active and completed projects"
+  ],
+  "jagdish": [
+    "Jagdish Cafe landing page with menu and table booking options",
+    "Vegetarian menu with search and category filters",
+    "Table reservation with a date, time and party size selector",
+    "Shopping cart with a pizza order and itemized bill",
+    "Admin inventory with dish images, prices and availability"
+  ],
+  "phonkify": [
+    "Phonkify interface concept showing twelve music app screens",
+    "Phonkify welcome, listening and search screens in the design concept",
+    "AI Studio, library and artist profile in the Phonkify concept",
+    "Phonkify concept showing playback, lyrics and the song queue"
+  ],
+  "prakriti": [
+    "Prakriti EV landing page with a scooter, model browser and test ride link",
+    "Model catalogue with scooter specifications and prices",
+    "Scooter specifications for range, charging time and top speed",
+    "Electric mobility articles and topic filters"
+  ],
+  "referee": [
+    "The Referee introduction to defining, analyzing and deciding between options",
+    "Tech stack decision prompt comparing two mobile development frameworks",
+    "Flutter and React Native comparison with a trade-off matrix",
+    "Analysis summary and a recommendation based on the selected priorities"
+  ],
+  "secure-notes": [
+    "Secure Notes controls for app lock, dark mode and backup files",
+    "Masked PIN entry for the app lock and private notes",
+    "Note editor with category and mood color options",
+    "Notes dashboard showing category filters and recent activity"
+  ],
+  "veg-recipe": [
+    "Veg Recipe AI home with a search field and featured vegetarian dishes",
+    "AI Kitchen generating a garden bowl recipe from supplied ingredients",
+    "Weekly meal planner with draggable recipes",
+    "Two saved dishes in the favorites view"
+  ]
+}

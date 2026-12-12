@@ -1,0 +1,432 @@
+.card {
+  --scrim: 1;
+  --controls: 0;
+  --cover-weight: 500;
+  position: relative;
+  isolation: isolate;
+  container-type: inline-size;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-width: 0;
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #fff;
+  color: #0b0b0e;
+  font-family: var(--sans), sans-serif;
+  box-shadow:
+    0 1px 0 rgba(0, 0, 0, 0.04),
+    0 0 0 1px rgba(0, 0, 0, 0.08);
+  -webkit-tap-highlight-color: transparent;
+}
+.card *,
+.card *::before,
+.card *::after {
+  box-sizing: border-box;
+}
+.card a {
+  text-decoration: none;
+}
+.card button {
+  margin: 0;
+  border: 0;
+  padding: 0;
+  display: grid;
+  place-items: center;
+  color: white;
+  cursor: pointer;
+  line-height: 1;
+}
+.card button:focus-visible,
+.card a:focus-visible {
+  outline: 3px solid #657aff;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 3px white;
+}
+.frame,
+.controls,
+.live {
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+.frame {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: -1;
+  background: #16171c;
+}
+.frame::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: var(--scrim);
+  background: linear-gradient(
+    to bottom,
+    rgba(3, 5, 10, 0.3),
+    rgba(3, 5, 10, 0.04) 26%,
+    rgba(3, 5, 10, 0.14) 48%,
+    rgba(3, 5, 10, 0.88) 84%,
+    rgba(3, 5, 10, 0.96)
+  );
+}
+.frame .cover,
+.frame .photo {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  display: block;
+  user-select: none;
+  pointer-events: none;
+  object-fit: cover;
+}
+.frame .photo {
+  object-fit: contain;
+  visibility: hidden;
+}
+.coverFace,
+.detailFace {
+  display: flex;
+  flex-direction: column;
+  visibility: hidden;
+  pointer-events: none;
+}
+.coverFace {
+  position: absolute;
+  inset: 0;
+  padding: clamp(1.125rem, 5.4cqw, 2.35rem);
+  justify-content: flex-end;
+  color: #fff;
+}
+.detailFace {
+  min-height: clamp(27.5rem, 89cqw, 39rem);
+  flex: 1 0 auto;
+  padding: 8px;
+}
+.placeholder {
+  flex: 1 1 auto;
+  min-height: clamp(15.75rem, 42cqw, 19rem);
+}
+.body {
+  padding: clamp(1rem, 4cqw, 1.75rem) clamp(0.5rem, 3.2cqw, 1.4rem)
+    clamp(0.65rem, 3.2cqw, 1.4rem);
+}
+.card .heading {
+  display: block;
+  margin: 0;
+  padding: 0;
+  font-family: var(--sans), sans-serif;
+  font-size: clamp(1.6rem, 7.8cqw, 3.15rem);
+  line-height: 1.12;
+  letter-spacing: -0.055em;
+  font-weight: var(--cover-weight);
+  text-wrap: balance;
+}
+.detailFace .heading {
+  font-size: clamp(1.5rem, 6cqw, 2.4rem);
+}
+.stack {
+  display: block;
+  font:
+    400 0.813rem/1.5 var(--mono),
+    monospace;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+.stack:not(.live) {
+  margin-top: 0.5rem;
+}
+.card .summary {
+  display: block;
+  padding: 0;
+  line-height: 1.45;
+  font-family: var(--sans), sans-serif;
+  font-weight: 400;
+  font-size: 1rem;
+  color: #43444c;
+  letter-spacing: -0.012em;
+}
+.card .body .summary {
+  margin: 0.7rem 0 0;
+}
+.foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 1rem;
+  margin-top: 1.125rem;
+}
+.links {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.875rem;
+  line-height: 1.2;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  margin-left: auto;
+}
+.links > * {
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+  color: #292a32;
+  min-height: 42px;
+}
+.card .links > a:hover {
+  color: #3049cd;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.study {
+  display: inline-grid;
+  place-items: center;
+  white-space: nowrap;
+  line-height: 1;
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  height: 44px;
+  padding: 0 1.25rem;
+  border-radius: 2rem;
+}
+.coverFace .study {
+  margin-top: 1.25rem;
+  align-self: flex-start;
+}
+.live {
+  margin: 0;
+  padding: 0;
+  pointer-events: none;
+}
+.card .summary.live,
+.links.live {
+  opacity: var(--controls);
+  margin: 0;
+  pointer-events: auto;
+}
+.card .study.live {
+  pointer-events: auto;
+}
+.live:not(.links) > span {
+  position: absolute;
+  display: block;
+  inset: 0;
+  color: white;
+}
+.live:not(.links) > span + span {
+  color: #0b0b0e;
+}
+.stack.live > span + span {
+  color: #41424a;
+}
+.card .study.live > span {
+  display: grid;
+  place-items: center;
+  border-radius: inherit;
+  color: white;
+  background: rgba(22, 22, 26, 0.56);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.55);
+  transition: background 0.2s;
+}
+.card .study.live > span[data-ink]::before {
+  content: attr(data-ink);
+}
+.card .study.live > span + span {
+  background: #0b0b0e;
+  color: white;
+  box-shadow: none;
+}
+.card .study.live:hover > span {
+  background: var(--blue, #364ecb);
+}
+.category,
+.card .workflowBtn,
+.card .toggle,
+.controls > button,
+.dots {
+  background: rgba(12, 12, 18, 0.82);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.23);
+  border-radius: 2rem;
+  color: #fff;
+}
+.category,
+.card .workflowBtn,
+.card .toggle {
+  position: absolute;
+  top: clamp(1rem, 4.6cqw, 1.95rem);
+}
+.category {
+  opacity: var(--scrim);
+  left: clamp(1rem, 4.6cqw, 1.95rem);
+  font:
+    400 0.75rem/1.2 var(--mono),
+    monospace;
+  letter-spacing: 0.035em;
+  text-transform: uppercase;
+  padding: 0.6rem 0.85rem;
+  pointer-events: none;
+}
+.card .toggle {
+  right: clamp(1rem, 4.6cqw, 1.95rem);
+  width: 44px;
+  height: 44px;
+}
+.toggle svg {
+  transition: transform 0.35s;
+}
+.card[data-open="true"] .toggle svg {
+  transform: rotate(45deg);
+}
+.card[data-open="false"] .toggle::after {
+  content: "";
+  position: absolute;
+  inset: -2400px;
+}
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 0.7rem;
+  pointer-events: none;
+  opacity: var(--controls);
+}
+.controls > button {
+  flex: none;
+  width: 42px;
+  height: 42px;
+}
+.dots {
+  display: flex;
+  align-items: center;
+  position: absolute;
+  left: 50%;
+  bottom: 0.6rem;
+  padding: 0 0.35rem;
+  transform: translateX(-50%);
+}
+.dots button {
+  width: 24px;
+  height: 30px;
+  background: transparent;
+  border-radius: 1rem;
+}
+.dots button::before {
+  content: "";
+  display: block;
+  background: #b8bac5;
+  width: 6px;
+  height: 6px;
+  border-radius: 3px;
+}
+.dots button[aria-current="true"]::before {
+  background: white;
+  width: 15px;
+}
+.controls:not([inert]) button {
+  pointer-events: auto;
+}
+.card .toggle:hover,
+.controls > button:hover {
+  background: var(--blue, #364ecb);
+}
+.card:not([data-ready]) .coverFace {
+  visibility: visible;
+}
+.card:not([data-ready]) .coverFace .study {
+  visibility: hidden;
+}
+.card:not([data-ready]) .live:not(.study) {
+  visibility: hidden;
+}
+.card:not([data-ready]) .study.live {
+  left: clamp(1.125rem, 5.4cqw, 2.35rem);
+  bottom: clamp(1.125rem, 5.4cqw, 2.35rem);
+  width: 7.5rem;
+  top: auto;
+}
+@container (min-width:445px) {
+  .coverFace {
+    padding-right: calc(clamp(1.125rem, 5.4cqw, 2.35rem) + 8.2rem);
+  }
+  .coverFace .study {
+    position: absolute;
+    bottom: clamp(1.125rem, 5.4cqw, 2.35rem);
+    right: clamp(1.125rem, 5.4cqw, 2.35rem);
+  }
+}
+@container (max-width:444px) {
+  .frame::after {
+    background: linear-gradient(
+      to bottom,
+      rgba(3, 5, 10, 0.28),
+      rgba(3, 5, 10, 0.06) 30%,
+      rgba(3, 5, 10, 0.28) 44%,
+      rgba(3, 5, 10, 0.91) 77%,
+      rgba(3, 5, 10, 0.95)
+    );
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .toggle svg,
+  .card .study.live > span {
+    transition: none;
+  }
+}
+
+.card .workflowBtn {
+  opacity: var(--controls);
+  left: clamp(1rem, 4.6cqw, 1.95rem);
+  padding: 0 1rem;
+  height: 44px;
+  font-size: 0.875rem;
+  letter-spacing: -0.02em;
+  font-weight: 500;
+}
+.card .workflowBtn:hover {
+  background: var(--blue, #364ecb);
+}
+.workflow {
+  list-style: none;
+  visibility: hidden;
+  margin: 0;
+  display: flex;
+  position: absolute;
+  inset: 0;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 4rem 3.5rem 3rem;
+  font:
+    400 0.875rem/1.2 var(--sans),
+    sans-serif;
+  color: #fff;
+  background-color: #15161e;
+  background-image: radial-gradient(#919cff2b 0.85px, transparent 0.85px);
+  background-size: 14px 14px;
+}
+.workflow li {
+  position: relative;
+  padding: 0.15rem 0.45rem;
+  border: 1px solid #707cb8;
+  border-radius: 4px;
+  min-width: min(12rem, 100%);
+  text-align: center;
+  background: #222434;
+}
+.workflow li:last-child {
+  background: #b5bfff;
+  color: #111426;
+}
+.workflow li + li::before {
+  content: "";
+  width: 1px;
+  height: calc(0.5rem + 1px);
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  background: #b5bfff;
+}
