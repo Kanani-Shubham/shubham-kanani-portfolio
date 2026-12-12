@@ -18,28 +18,28 @@ The gzip column estimates compression locally. Each row excludes scripts, styles
 
 | Route | HTML (KiB) | Gzip (KiB) |
 | --- | ---: | ---: |
-| / | 129.3 | 20.4 |
-| /about/ | 20.9 | 5.7 |
-| /achievements/ | 19.0 | 5.0 |
-| /contact/ | 22.1 | 5.4 |
-| /experience/ | 21.5 | 5.5 |
-| /lab/ | 20.9 | 5.2 |
-| /projects/ | 27.2 | 6.0 |
-| /projects/daily247/ | 31.7 | 6.8 |
-| /projects/ecosphere/ | 36.2 | 7.6 |
-| /projects/gov-exam/ | 34.4 | 7.2 |
-| /projects/jagdish/ | 34.4 | 7.2 |
-| /projects/mockmate/ | 35.2 | 7.3 |
-| /projects/phonkify/ | 31.4 | 6.6 |
-| /projects/prakriti/ | 34.6 | 7.2 |
-| /projects/referee/ | 34.9 | 7.3 |
-| /projects/secure-notes/ | 33.9 | 7.1 |
-| /projects/talentos/ | 35.1 | 7.4 |
-| /projects/tender/ | 34.0 | 7.1 |
-| /projects/trademind/ | 35.2 | 7.3 |
-| /projects/veg-recipe/ | 34.2 | 7.1 |
-| /recruiter/ | 42.9 | 8.7 |
-| /resume/ | 24.5 | 5.0 |
+| / | 129.1 | 20.4 |
+| /about/ | 20.7 | 5.7 |
+| /achievements/ | 18.8 | 4.9 |
+| /contact/ | 21.9 | 5.4 |
+| /experience/ | 21.3 | 5.5 |
+| /lab/ | 20.6 | 5.1 |
+| /projects/ | 27.0 | 6.0 |
+| /projects/daily247/ | 31.2 | 6.7 |
+| /projects/ecosphere/ | 35.8 | 7.6 |
+| /projects/gov-exam/ | 33.7 | 7.1 |
+| /projects/jagdish/ | 33.8 | 7.2 |
+| /projects/mockmate/ | 34.7 | 7.3 |
+| /projects/phonkify/ | 30.8 | 6.6 |
+| /projects/prakriti/ | 34.0 | 7.2 |
+| /projects/referee/ | 34.4 | 7.3 |
+| /projects/secure-notes/ | 33.4 | 7.1 |
+| /projects/talentos/ | 34.6 | 7.3 |
+| /projects/tender/ | 33.4 | 7.0 |
+| /projects/trademind/ | 34.6 | 7.2 |
+| /projects/veg-recipe/ | 33.8 | 7.1 |
+| /recruiter/ | 42.6 | 8.7 |
+| /resume/ | 24.3 | 5.0 |
 
 ## Asset sizes across the full export
 
@@ -47,7 +47,7 @@ These are file sizes before HTTP compression. Only a subset transfers on a given
 
 | Asset type | Size (KiB) |
 | --- | ---: |
-| JavaScript | 1164.4 |
+| JavaScript | 1164.5 |
 | CSS | 58.7 |
 | Fonts | 204.9 |
 | Images | 5210.8 |

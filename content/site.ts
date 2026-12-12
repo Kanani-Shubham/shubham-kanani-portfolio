@@ -1,6 +1,5 @@
 export const origin =
-  process.env.NEXT_PUBLIC_SITE_URL ||
-  "https://shubham-kanani.chivalroustanager2.chatgpt.site";
+  process.env.NEXT_PUBLIC_SITE_URL || "https://shubhamkanani.is-a.dev";
 export const title = "Shubham Kanani — AI Engineer & Full Stack Developer";
 export const description =
   "Explore Shubham Kanani’s AI engineering projects, technical case studies, research and internship experience in Gujarat, India.";
