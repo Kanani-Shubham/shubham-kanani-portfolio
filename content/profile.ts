@@ -2,7 +2,7 @@ export const profile = {
   name: "Shubham Kanani",
   email: "shubhamkanani.2006@gmail.com",
   github: "https://github.com/Kanani-Shubham",
-  linkedin: "https://www.linkedin.com/in/shubham-kanani-5694802b3/",
+  linkedin: "https://www.linkedin.com/in/kanani-shubham/",
   game: "https://shubhamkanani.netlify.app/",
   available: "Open to six-month internships",
   location: "Gujarat, India",

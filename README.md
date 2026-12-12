@@ -10,7 +10,7 @@
 [![Static Export](https://img.shields.io/badge/Output-Static%20Export-0F766E?style=flat-square)](next.config.mjs)
 [![QA Status](https://img.shields.io/badge/QA%20Checks-22%20Pages%20Passed-16A34A?style=flat-square)](QA.md)
 
-[Live Profile](https://github.com/Kanani-Shubham) · [LinkedIn](https://www.linkedin.com/in/shubham-kanani-5694802b3/) · [Research Paper (JATIR)](https://www.jatir.org/article.php?paperid=140073) · [QA Report](QA.md) · [Licenses](LICENSES.md)
+[Live Profile](https://github.com/Kanani-Shubham) · [LinkedIn](https://www.linkedin.com/in/kanani-shubham/) · [Research Paper (JATIR)](https://www.jatir.org/article.php?paperid=140073) · [QA Report](QA.md) · [Licenses](LICENSES.md)
 
 <br />
 
